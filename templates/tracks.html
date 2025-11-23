@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Robot Tracks</h1>
+
+<div class="tracks-container">
+  <canvas id="trackCanvas"></canvas>
+  <div class="tracks-controls">
+    <label>
+      Time:
+      <input type="range" id="timeSlider" min="0" max="100" value="0">
+    </label>
+    <button id="playPause">Play</button>
+  </div>
+</div>
+
+<!-- Single ES-module entrypoint for the 3D viewer -->
+<script type="module" src="{{ url_for('static', filename='js/tracks-module.js') }}"></script>
+{% endblock %}

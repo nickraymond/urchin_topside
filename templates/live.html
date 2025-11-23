@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Live Cameras</h1>
+
+<div class="cam-grid">
+  {% for cam in cams %}
+  <div class="cam-tile">
+    <div class="cam-title">{{ cam.name }}</div>
+    <div class="cam-video-wrapper">
+      <img src="{{ cam.url }}" class="cam-video" alt="{{ cam.name }}">
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

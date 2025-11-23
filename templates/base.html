@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UrchinCam Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-title">UrchinCam</div>
+    <nav class="topbar-nav">
+      <a href="{{ url_for('live') }}">Live Cameras</a>
+      <a href="{{ url_for('tracks') }}">Robot Tracks</a>
+    </nav>
+  </header>
+  <main class="main">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>
